@@ -4,11 +4,12 @@ public class print1ToN {
     static void main() {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        printIncrease(n);
+        int count = 1;
+        printIncrease(n,count);
     }
 
-    static void printIncrease(int n){
-        if (n == 0){
+    static void printIncrease(int n,int count){
+        if (count > n){
             return;
         }
         System.out.println(count);
